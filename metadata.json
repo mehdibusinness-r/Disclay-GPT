@@ -1,0 +1,8 @@
+
+{
+  "name": "Disclay GPT",
+  "description": "A high-performance AI assistant for solving exercises, generating professional images, and providing reliable information with real-time web search.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
